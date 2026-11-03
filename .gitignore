@@ -1,0 +1,19 @@
+# Godot 4+ specific ignores
+.godot/
+/android/
+
+# Archivos generados por Godot
+.godot/
+
+# Exportaciones
+/export/
+/builds/
+
+# Archivos temporales
+*.tmp
+*.log
+
+# Variables privadas
+.env
+.env.*
+!.env.example

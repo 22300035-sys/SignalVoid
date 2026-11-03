@@ -1,0 +1,2 @@
+Godot: 512x512 PNG RGBA, 4 columnas x 4 filas, fotogramas 128x128. Filas: abajo, izquierda, derecha, arriba. Cuatro poses por direccion. Velocidad sugerida: 5 FPS.
+Se procesaron los originales de 4x4 para evitar recortes. Las poses de la fuente son muy parecidas; revisar el ciclo de caminar.
