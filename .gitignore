@@ -1,0 +1,19 @@
+# Local backups and untouched Godot extraction remain on disk.
+/Backup/
+/Original/
+# Unity generated data
+**/[Ll]ibrary/
+**/[Tt]emp/
+**/[Oo]bj/
+**/[Ll]ogs/
+**/UserSettings/
+**/Builds/
+**/bin/
+.vs/
+# Local validation runs and previews
+/Validation/*
+!/Validation/Program.cs
+!/Validation/Validation.csproj
+!/Validation/StoryTests/
+/Validation/StoryTests/bin/
+/Validation/StoryTests/obj/
